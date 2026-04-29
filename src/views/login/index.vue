@@ -126,7 +126,8 @@ import { ref, reactive, onMounted } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { useUserStore } from '@/stores/user'
-import { register, getCaptcha } from '@/api/user'
+import { register } from '@/api/user'
+import { getCaptcha } from '@/api/common'
 
 const router = useRouter()
 const route = useRoute()
